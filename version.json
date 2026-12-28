@@ -1,13 +1,7 @@
 {
-  "name": "MUDSTER Mirrors",
-  "type": "mirrors",
-  "version": "261226_test3",
-  "file": "MUDSTER_Mirrors.zip",
-  "size": 850447,
-  "sha256": "6f9c1463b5dedafda33a2128430115d1c8284fd08d4846911bffc6e7c905d3ea",
-  "md5": "286c0b6e1fcbf65ca639b0d6112c9106",
-  "keep": [
-    "MUDSTER/MUDSTER_mirror.ini",
-    "MUDSTER/MUDSTER_options.ini"
-  ]
+  "name": "Atdega Mod Pack",
+  "version": "8.2.6",
+  "release_date": "2026-12-28",
+  "download_url": "",
+  "changelog": "Current public version of Atdega Mod Pack"
 }
