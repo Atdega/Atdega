@@ -10,8 +10,9 @@
 *Создаём модификации, инструменты и новые возможности для сообщества симуляторов.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Atdega-181717?style=for-the-badge&logo=github)](https://github.com/Atdega)
-[![Focus](https://img.shields.io/badge/Focus-Vehicle%20Simulation-c62828?style=for-the-badge)](#projects--проекты)
-[![Community](https://img.shields.io/badge/Made%20for-the-Community-343a40?style=for-the-badge)](#about--о-проекте)
+[![Telegram](https://img.shields.io/badge/Telegram-Atdega-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Atdega)
+[![Boosty](https://img.shields.io/badge/Boosty-Support-orange?style=for-the-badge)](https://boosty.to/atdega)
+[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/um2S8ZZfAA)
 
 </div>
 
@@ -54,12 +55,25 @@ Atdega Studio — независимый проект, посвящённый а
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## Connect / Связь
+## Connect & Support / Связь и поддержка
 
-For project updates, releases and collaboration, follow this profile and check the repositories below.  
-Следите за обновлениями проектов, релизами и новыми разработками в репозиториях.
+Stay connected, follow project updates and join the community.  
+Следите за новостями проектов, поддерживайте разработку и присоединяйтесь к сообществу.
 
-<!-- Add your public website, YouTube channel, Discord, or support links here when ready. -->
+<div align="center">
+
+[![Telegram](https://img.shields.io/badge/Telegram-канал%20и%20новости-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Atdega)
+[![Boosty](https://img.shields.io/badge/Boosty-поддержать%20проект-orange?style=for-the-badge)](https://boosty.to/atdega)
+[![Discord](https://img.shields.io/badge/Discord-сообщество-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/um2S8ZZfAA)
+
+[![STMods](https://img.shields.io/badge/STMods-Atdega%20Mod%20Pack-c62828?style=for-the-badge)](https://stmods.org/spintires_mudrunner/mods/atdega_mod_pack_realistichnaya_grafika_by_atdega_for_mudrunner/)
+
+</div>
+
+- **Telegram:** [t.me/Atdega](https://t.me/Atdega) — новости и обновления / updates.
+- **Boosty:** [boosty.to/atdega](https://boosty.to/atdega) — поддержка проекта / support the project.
+- **Discord:** [discord.gg/um2S8ZZfAA](https://discord.gg/um2S8ZZfAA) — сообщество / community.
+- **STMods:** [Atdega Mod Pack для MudRunner](https://stmods.org/spintires_mudrunner/mods/atdega_mod_pack_realistichnaya_grafika_by_atdega_for_mudrunner/) — страница модпака / mod pack page.
 
 ---
 
